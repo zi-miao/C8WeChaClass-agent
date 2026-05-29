@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Submission",
+  "description": "Student challenge submission schema",
+  "type": "object",
+  "required": ["student_id", "challenge_id", "timestamp", "status"],
+  "properties": {
+    "student_id": {"type": "string", "description": "Student wechat_id"},
+    "challenge_id": {"type": "string", "description": "Challenge ID (e.g., C1, C2A)"},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "type": {"type": "string"},
+          "size": {"type": "integer"},
+          "path": {"type": "string"}
+        }
+      }
+    },
+    "level_claimed": {"type": "string", "enum": ["Bronze", "Silver", "Gold", "Platinum"]},
+    "status": {"type": "string", "enum": ["received", "reviewing", "accepted", "needs_revision"]}
+  }
+}

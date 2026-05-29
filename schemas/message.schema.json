@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeChat Message",
+  "description": "Standardized WeChat message schema",
+  "type": "object",
+  "required": ["msg_id", "timestamp", "sender", "type", "content"],
+  "properties": {
+    "msg_id": {
+      "type": "string",
+      "description": "Unique message identifier"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp with timezone"
+    },
+    "sender": {
+      "type": "object",
+      "required": ["wechat_id", "nickname"],
+      "properties": {
+        "wechat_id": {"type": "string"},
+        "nickname": {"type": "string"}
+      }
+    },
+    "type": {
+      "type": "string",
+      "enum": ["text", "image", "file", "voice", "link", "system"],
+      "description": "Message type"
+    },
+    "content": {"type": "string", "description": "Message text content"},
+    "media_ref": {"type": "string", "description": "Path to attachment if any"},
+    "reply_to": {"type": "string", "description": "Parent msg_id if this is a reply"}
+  }
+}

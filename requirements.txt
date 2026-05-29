@@ -1,0 +1,15 @@
+# C8 WeChat Class Management Agent
+# Dependencies
+
+# Data Processing
+pyyaml>=6.0
+jsonschema>=4.0
+
+# Web Dashboard (Level 4)
+# No extra dependencies - uses built-in http.server
+
+# Graph Database (Level 3)
+# Built on SQLite - no extra dependency
+
+# Optional: LLM-based classification
+# openai>=1.0  # uncomment to use LLM classifier

@@ -1,0 +1,20 @@
+{
+  "challenges": [
+    {"id": "C1", "name_cn": "Python 基础", "name_en": "Python Basics", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C1", "c1", "挑战1", "Challenge 1"]},
+    {"id": "C2A", "name_cn": "数据分析入门", "name_en": "Data Analysis Intro", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C2A", "c2a", "挑战2A", "Challenge 2A"]},
+    {"id": "C3", "name_cn": "群内参与", "name_en": "Group Participation", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C3", "c3", "挑战3", "Challenge 3"]},
+    {"id": "C3C", "name_cn": "协作挑战", "name_en": "Collaboration", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C3C", "c3c", "挑战3C", "Challenge 3C"]},
+    {"id": "C4", "name_cn": "技能分享", "name_en": "Skill Share", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C4", "c4", "挑战4", "Challenge 4"]},
+    {"id": "C4B", "name_cn": "技能分享进阶", "name_en": "Skill Share Advanced", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C4B", "c4b", "挑战4B", "Challenge 4B"]},
+    {"id": "C4C", "name_cn": "公众号", "name_en": "WeChat Article", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C4C", "c4c", "挑战4C", "公众号"]},
+    {"id": "C5", "name_cn": "GitHub", "name_en": "GitHub", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C5", "c5", "挑战5", "Challenge 5", "github"]},
+    {"id": "C5A", "name_cn": "GitHub 基础", "name_en": "GitHub Basics", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C5A", "c5a", "挑战5A"]},
+    {"id": "C6A", "name_cn": "仪表盘", "name_en": "Dashboard", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C6A", "c6a", "挑战6A", "仪表盘", "dashboard"]},
+    {"id": "C8", "name_cn": "微信群班级管理", "name_en": "WeChat Class Management", "levels": ["Bronze", "Silver", "Gold", "Platinum"], "signal_keywords": ["C8", "c8", "挑战8", "Challenge 8", "班级管理", "class management"]}
+  ],
+  "group_config": {
+    "name": "AI+X Elite Class",
+    "wechat_group_id": "Elite20",
+    "members": []
+  }
+}
